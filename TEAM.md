@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Cá nhân · Lớp: L3B · Repo: K5-L3B-Track3-Day21-TruongVanHai-2A202604018-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Trương Văn Hải (trưởng nhóm) | 2A202604018 | Toàn bộ (CP1–CP4) | chưa |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## TruongVanHai-2A202604018
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1, CP2, CP3, CP4
+- Đã làm gì: Thực hiện toàn bộ quy trình Lab 21 theo đường LogiX mặc định gồm kiểm tra mask audit (CP1), huấn luyện LoRA SFT trên Qwen3-0.6B (CP2), đánh giá so sánh base vs adapted kèm regression check trên SQL (CP3), và export GGUF + kiểm tra round-trip (CP4).
+- Đóng góp: 100%
