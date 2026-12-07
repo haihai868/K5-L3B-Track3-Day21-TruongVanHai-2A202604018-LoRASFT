@@ -4,7 +4,7 @@ Tên nhóm: Cá nhân · Lớp: L3B · Repo: K5-L3B-Track3-Day21-TruongVanHai-2A
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Trương Văn Hải (trưởng nhóm) | 2A202604018 | Toàn bộ (CP1–CP4) | chưa |
+| 1 | Trương Văn Hải (trưởng nhóm) | 2A202604018 | Toàn bộ (CP1–CP4) | có |
 
 # Cá nhân
 
